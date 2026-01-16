@@ -1,2 +1,3 @@
 rootProject.name = 'SpringBackendLecture'
 include 'src:main:untitled'
+include 'src:main:untitled2'
